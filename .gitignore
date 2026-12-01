@@ -1,0 +1,10 @@
+# Proposta comercial (tem o valor cobrado do cliente): nunca vai para o Git
+apresentacao/
+
+# Anotações internas e configuração local
+prompt-*.md
+.claude/
+
+# Sistema
+Thumbs.db
+.DS_Store
